@@ -1,6 +1,6 @@
 # Travel-Nature-Photography
 Travel and Nature Photography Webpage using HTML and CSS.
-# Problem 1: Creating a Scroll Button Without JavaScript
+# Problem: Creating a Scroll Button 
 
 ### The Problem I Faced
 
